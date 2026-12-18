@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soluzioni Informatiche · Eugenio Ferretti</title>
+<meta name="claude:search" content="Sito di una pagina per Soluzioni Informatiche di Eugenio Ferretti: assistenza informatica per privati, professionisti e piccole aziende. Servizi, a chi si rivolge, come funziona l'intervento, domande frequenti e contatti. Fascia azzurra con illustrazione di una scrivania con computer, rete e scudo di sicurezza, accenti arancioni.">
+<meta name="description" content="Soluzioni Informatiche di Eugenio Ferretti: assistenza su computer, reti, sicurezza e backup per privati, professionisti e piccole aziende. Interventi a domicilio e da remoto.">
+<link rel="canonical" href="https://soluzioninformatiche.it/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Soluzioni Informatiche">
+<meta property="og:url" content="https://soluzioninformatiche.it/">
+<meta property="og:title" content="Soluzioni Informatiche · Eugenio Ferretti">
+<meta property="og:description" content="Assistenza informatica per privati, professionisti e piccole aziende. A domicilio e da remoto.">
+<meta name="theme-color" content="#10223a">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310223a'/%3E%3Cpath d='M18 40V22h28v18' fill='none' stroke='%234fb3e8' stroke-width='4'/%3E%3Cpath d='M12 44h40' stroke='%23ff7a1a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --sky:#4fb3e8;
+  --navy:#10223a;
+  --orange:#ff7a1a;
+  --bg:light-dark(#ffffff,#0b1726);
+  --soft:light-dark(#eef6fb,#11233a);
+  --ink:light-dark(#10223a,#e8f1f8);
+  --muted:light-dark(#4a5d72,#a9bccd);
+  --line:light-dark(#d6e4ee,#22384f);
+  --card:light-dark(#ffffff,#132a44);
+  --head:"Outfit",system-ui,sans-serif;
+  --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2rem,4.2vw,3rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1rem}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:1rem;top:-5rem;z-index:50;padding:.7rem 1rem;background:#fff;color:#000}
+.skip:focus{top:1rem}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.todo{color:var(--muted);font-style:italic}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.brand b{font-family:var(--head);font-weight:600;font-size:1.25rem;display:block;line-height:1.1}
+.brand small{display:block;font-size:.8rem;color:#b9d3e6}
+nav{display:flex;gap:1.6rem;align-items:center}
+nav a{text-decoration:none;font-size:.95rem;padding:.4rem 0}
+nav a:hover{color:var(--sky)}
+nav .cta{padding:.6rem 1.1rem;border-radius:10px;background:var(--orange);color:#10223a;font-weight:600}
+nav .cta:hover{background:#ff9447;color:#10223a}
+.menu{display:none;width:46px;height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:none;color:inherit;font-size:1.2rem;cursor:pointer}
+
+/* hero */
+.hero{background:var(--sky);color:var(--navy);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.5rem;align-items:center;padding-block:4rem}
+.hero h1{font-size:clamp(2.5rem,5.4vw,4.2rem)}
+.lead{font-size:1.2rem;max-width:34rem;margin:1.4rem 0 2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:50px;padding:.8rem 1.5rem;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.link{font-weight:600;text-underline-offset:.3em;text-decoration-thickness:2px;text-decoration-color:var(--orange)}
+.pills{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 0;padding:0;list-style:none}
+.pills li{background:rgba(255,255,255,.55);padding:.35rem .8rem;border-radius:99px;font-size:.9rem;font-weight:500}
+.art svg{display:block;width:100%;height:auto}
+
+/* sections */
+section{padding-block:clamp(4rem,8vw,6.5rem)}
+.kicker{color:var(--orange);font-weight:600;margin-bottom:.7rem}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-bottom:2.5rem}
+.head p{max-width:32rem;margin:0;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1rem}
+.svc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.6rem}
+.svc svg{width:44px;height:44px;margin-bottom:1rem}
+.svc h3{margin-bottom:.5rem}
+.svc p{margin:0;color:var(--muted);font-size:.97rem}
+
+.who{background:var(--soft)}
+.who .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.who article{border-top:4px solid var(--sky);padding-top:1.2rem}
+.who h3{font-size:1.6rem;margin-bottom:.6rem}
+.who p{color:var(--muted)}
+
+.steps{background:var(--navy);color:#fff}
+.steps .kicker{color:var(--sky)}
+.track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;margin:3rem 0 0;padding:0;list-style:none;counter-reset:s}
+.track li{position:relative;padding-top:4rem}
+.track li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;background:var(--orange);color:var(--navy);font-family:var(--head);font-weight:600;font-size:1.2rem}
+.track li::after{content:"";position:absolute;top:1.4rem;left:3.4rem;right:-1rem;height:2px;background:rgba(79,179,232,.4)}
+.track li:last-child::after{display:none}
+.track h3{margin-bottom:.4rem}
+.track p{color:#b9d3e6;margin:0}
+
+.two{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,5rem);align-items:start}
+details{border-bottom:1px solid var(--line);padding:1rem 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--head);font-weight:500;font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:44px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--orange);font-size:1.6rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;color:var(--muted);max-width:44rem}
+
+.contact{background:var(--sky);color:var(--navy)}
+.contact .lead{margin-bottom:0}
+.panel{background:#fff;color:#10223a;border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem)}
+.panel h3{font-size:1.5rem}
+dl{display:grid;gap:1rem;margin:1.4rem 0 0}
+dt{font-size:.85rem;color:#4a5d72;font-weight:600}
+dd{margin:0}
+.panel .todo{color:#4a5d72}
+
+footer{background:var(--navy);color:#b9d3e6;padding-block:2.2rem;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
+footer b{font-family:var(--head);color:#fff;font-weight:600}
+footer p{margin:0}
+
+@media (max-width:900px){
+  .menu{display:grid;place-items:center}
+  nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.25rem;background:var(--navy)}
+  nav.open{display:flex}
+  nav a{padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  nav .cta{margin-top:1rem;text-align:center;border:0}
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .hero .wrap{padding-top:3rem}
+  .track{grid-template-columns:1fr 1fr}
+  .track li::after{display:none}
+}
+@media (max-width:560px){.track{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenuto">Vai al contenuto</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Soluzioni Informatiche, torna all’inizio">
+      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1c3656"/><path d="M18 40V22h28v18" fill="none" stroke="#4fb3e8" stroke-width="4"/><path d="M12 44h40" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"/></svg>
+      <span><b>Soluzioni Informatiche</b><small>Eugenio Ferretti</small></span>
+    </a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu">☰</button>
+    <nav id="nav" aria-label="Navigazione principale">
+      <a href="#servizi">Servizi</a>
+      <a href="#per-chi">Per chi</a>
+      <a href="#come-funziona">Come funziona</a>
+      <a href="#domande">Domande</a>
+      <a class="cta" href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenuto">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <h1>Il computer non va? Ci pensa Eugenio.</h1>
+        <p class="lead">Assistenza informatica per privati, professionisti e piccole aziende: riparazioni, reti, sicurezza e backup, spiegati in parole semplici.</p>
+        <div class="btns">
+          <a class="btn" href="#contatti">Richiedi assistenza <span aria-hidden="true">→</span></a>
+          <a class="link" href="#servizi">Vedi i servizi</a>
+        </div>
+        <ul class="pills">
+          <li>A domicilio</li>
+          <li>Da remoto</li>
+          <li>Preventivo prima di intervenire</li>
+        </ul>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 600 440">
+          <!-- nuvola e collegamenti -->
+          <path d="M455 70a38 38 0 0 1 73 8 30 30 0 0 1-4 60H440a32 32 0 0 1 15-68z" fill="#fff"/>
+          <path d="M480 140v60M480 200H360" stroke="#10223a" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+          <!-- router -->
+          <rect x="70" y="150" width="120" height="44" rx="10" fill="#10223a"/>
+          <circle cx="95" cy="172" r="5" fill="#ff7a1a"/><circle cx="113" cy="172" r="5" fill="#4fb3e8"/><circle cx="131" cy="172" r="5" fill="#4fb3e8"/>
+          <path d="M95 150v-34M165 150v-34" stroke="#10223a" stroke-width="5" stroke-linecap="round"/>
+          <path d="M130 108a26 26 0 0 1 36 0M120 96a42 42 0 0 1 56 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M190 172h70" stroke="#10223a" stroke-width="3" stroke-dasharray="6 6"/>
+          <!-- scrivania -->
+          <rect x="30" y="380" width="540" height="16" rx="6" fill="#10223a"/>
+          <rect x="60" y="396" width="14" height="44" fill="#10223a"/><rect x="526" y="396" width="14" height="44" fill="#10223a"/>
+          <!-- monitor -->
+          <rect x="230" y="150" width="270" height="180" rx="14" fill="#10223a"/>
+          <rect x="246" y="166" width="238" height="140" rx="6" fill="#eaf6fd"/>
+          <rect x="262" y="184" width="120" height="12" rx="6" fill="#10223a"/>
+          <rect x="262" y="206" width="180" height="8" rx="4" fill="#9fd3f0"/>
+          <rect x="262" y="222" width="150" height="8" rx="4" fill="#9fd3f0"/>
+          <rect x="262" y="248" width="86" height="34" rx="8" fill="#ff7a1a"/>
+          <path d="M440 245l12 12 22-24" stroke="#10223a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="350" y="330" width="30" height="34" fill="#10223a"/>
+          <rect x="310" y="362" width="110" height="18" rx="6" fill="#10223a"/>
+          <!-- portatile -->
+          <rect x="86" y="276" width="124" height="80" rx="8" fill="#1c3656"/>
+          <rect x="96" y="286" width="104" height="60" rx="4" fill="#4fb3e8" opacity=".55"/>
+          <path d="M70 356h156l-10 24H80z" fill="#10223a"/>
+          <!-- scudo -->
+          <path d="M530 250l40 14v30c0 28-18 46-40 56-22-10-40-28-40-56v-30z" fill="#ff7a1a"/>
+          <path d="M514 298l12 12 20-22" stroke="#10223a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- tazza -->
+          <rect x="452" y="344" width="30" height="36" rx="6" fill="#fff"/>
+          <path d="M482 352h8a8 8 0 0 1 0 16h-8" stroke="#fff" stroke-width="5" fill="none"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="servizi">
+    <div class="wrap">
+      <div class="head">
+        <div><p class="kicker">Servizi</p><h2>Cosa posso fare per te.</h2></div>
+        <p>Dal computer che non si accende alla rete dell’ufficio: un solo riferimento per tutto quello che riguarda la tecnologia di ogni giorno.</p>
+      </div>
+      <div class="grid" id="services"></div>
+    </div>
+  </section>
+
+  <section class="who" id="per-chi">
+    <div class="wrap">
+      <div class="head"><div><p class="kicker">Per chi</p><h2>Un aiuto su misura.</h2></div></div>
+      <div class="grid">
+        <article><h3>Privati e famiglie</h3><p>Computer lento, stampante che non stampa, Wi-Fi che non arriva in camera, foto da mettere al sicuro. Interventi a casa o da remoto, senza linguaggio tecnico.</p></article>
+        <article><h3>Professionisti</h3><p>Studi, uffici e partite IVA che non possono permettersi di restare fermi: postazioni sempre in ordine, posta e dati protetti, aiuto rapido quando serve.</p></article>
+        <article><h3>Piccole aziende</h3><p>Reti, server, backup e sicurezza gestiti con continuità, con la possibilità di un’assistenza programmata invece di correre ai ripari.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="come-funziona">
+    <div class="wrap">
+      <p class="kicker">Come funziona</p>
+      <h2>Dal problema alla soluzione, senza sorprese.</h2>
+      <ol class="track">
+        <li><h3>Mi contatti</h3><p>Per telefono, WhatsApp o email: mi racconti cosa succede.</p></li>
+        <li><h3>Prima valutazione</h3><p>Capisco il problema, spesso già al telefono o con un collegamento da remoto.</p></li>
+        <li><h3>Preventivo</h3><p>Ti dico cosa serve e quanto costa, prima di mettere mano a qualsiasi cosa.</p></li>
+        <li><h3>Intervento</h3><p>A domicilio o da remoto. Alla fine ti spiego cosa ho fatto e come evitare che succeda di nuovo.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="domande">
+    <div class="wrap two">
+      <div><p class="kicker">Domande frequenti</p><h2>Prima di chiamare.</h2></div>
+      <div>
+        <details><summary>Come funziona l’assistenza da remoto?</summary><p>Installi un piccolo programma che ti indico e mi comunichi un codice: così vedo il tuo schermo e risolvo il problema mentre guardi. Il collegamento lo avvii tu e si chiude a fine intervento.</p></details>
+        <details><summary>Quanto costa un intervento?</summary><p>Dipende dal problema. Prima di iniziare ricevi sempre un preventivo chiaro, senza costi nascosti.</p></details>
+        <details><summary>Posso recuperare i dati da un disco rotto?</summary><p>Spesso sì. Il primo consiglio è non continuare a usare il dispositivo: più lo si usa, più si rischia di perdere i dati. Contattami e valutiamo insieme.</p></details>
+        <details><summary>Conviene riparare o comprare un computer nuovo?</summary><p>Te lo dico con sincerità dopo averlo visto. Spesso un aggiornamento (per esempio un disco SSD) basta a dargli nuova vita; quando non conviene, ti aiuto a scegliere quello giusto e a trasferire tutti i dati.</p></details>
+        <details><summary>Quali zone copri?</summary><p>Gli interventi a domicilio si fanno in <span class="todo">zona da inserire</span>. L’assistenza da remoto è disponibile ovunque.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contatti">
+    <div class="wrap two">
+      <div>
+        <p class="kicker" style="color:#10223a">Contatti</p>
+        <h2>Raccontami il problema, troviamo la soluzione.</h2>
+        <p class="lead">Rispondo personalmente. Se puoi, descrivi cosa succede e da quando: mi aiuta a capire subito come intervenire.</p>
+      </div>
+      <aside class="panel">
+        <h3>Soluzioni Informatiche</h3>
+        <p style="margin:0;color:#4a5d72">Eugenio Ferretti</p>
+        <dl>
+          <div><dt>Telefono e WhatsApp</dt><dd class="todo">Numero da inserire</dd></div>
+          <div><dt>Email</dt><dd class="todo">Indirizzo email da inserire</dd></div>
+          <div><dt>Zona</dt><dd class="todo">Città e zona da inserire · da remoto ovunque</dd></div>
+          <div><dt>Orari</dt><dd class="todo">Orari da inserire</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Soluzioni Informatiche</b> · Eugenio Ferretti</p>
+    <p>© <span id="year">2026</span> · P. IVA <span class="todo" style="color:inherit">da inserire</span> · soluzioninformatiche.it</p>
+  </div>
+</footer>
+
+<script>
+{
+  const ic={
+    pc:'<rect x="6" y="8" width="36" height="24" rx="3"/><path d="M18 40h12M24 32v8"/>',
+    wifi:'<path d="M8 20a23 23 0 0 1 32 0M14 26a14 14 0 0 1 20 0M20 32a6 6 0 0 1 8 0"/><circle cx="24" cy="38" r="2"/>',
+    shield:'<path d="M24 6l15 6v10c0 10-7 17-15 20-8-3-15-10-15-20V12z"/><path d="M18 24l5 5 8-9"/>',
+    backup:'<ellipse cx="24" cy="12" rx="14" ry="5"/><path d="M10 12v24c0 3 6 5 14 5s14-2 14-5V12M10 24c0 3 6 5 14 5s14-2 14-5"/>',
+    remote:'<rect x="4" y="10" width="22" height="16" rx="2"/><rect x="26" y="22" width="18" height="14" rx="2"/><path d="M15 26v6h11"/>',
+    web:'<circle cx="24" cy="24" r="17"/><path d="M7 24h34M24 7c6 6 6 28 0 34M24 7c-6 6-6 28 0 34"/>'
+  };
+  const services=[
+    ['pc','Assistenza computer','Riparazione, pulizia e velocizzazione di PC e Mac, installazione di programmi, aggiornamenti e configurazione di stampanti e periferiche.'],
+    ['wifi','Reti e Wi-Fi','Configurazione di modem e router, Wi-Fi che copre tutta la casa o l’ufficio, reti cablate e condivisione di stampanti e cartelle.'],
+    ['shield','Sicurezza','Rimozione di virus e programmi indesiderati, protezione dei dispositivi, password e account messi in sicurezza.'],
+    ['backup','Backup e recupero dati','Copie di sicurezza automatiche di documenti e foto, e recupero dei dati da dischi e chiavette danneggiati, quando possibile.'],
+    ['remote','Assistenza da remoto','Molti problemi si risolvono senza spostarsi: mi collego al tuo computer, con il tuo consenso, e intervengo subito.'],
+    ['web','Email, cloud e consulenza','Configurazione di posta e servizi cloud, consigli per l’acquisto di nuovi dispositivi e trasferimento dei dati dal vecchio al nuovo.']
+  ];
+  document.getElementById('services').innerHTML=services.map(([i,t,d])=>`<article class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+
+  const btn=document.querySelector('.menu'),nav=document.getElementById('nav');
+  const setMenu=o=>{nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));btn.textContent=o?'×':'☰';};
+  btn.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+  document.getElementById('year').textContent=String(new Date().getFullYear());
+}
+</script>
+</body>
+</html>
