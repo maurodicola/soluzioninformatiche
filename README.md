@@ -1,13 +1,10 @@
-# Soluzioni Informatiche
+# Informatica Zero
 
-Sito web di **Soluzioni Informatiche** — Eugenio Ferretti, assistenza informatica per privati, professionisti e piccole aziende.
+Sito web di **Informatica Zero** — assistenza informatica per privati, professionisti e piccole aziende.
+*La tecnologia, dal punto di partenza.*
 
-## Stato del progetto
+Sito statico di una pagina: `index.html` con le immagini del logo
+(`logo-informaticazero.png`, `logo-header.png`), le icone (`favicon.png`,
+`apple-touch-icon.png`) e l'anteprima per i social (`anteprima-informaticazero.jpg`).
 
-Prima bozza. Prima della pubblicazione vanno completati i campi segnati “da inserire”:
-telefono e WhatsApp, email, città e zona di intervento, orari e P. IVA.
-
-## Struttura
-
-Pagina unica in HTML, CSS e JavaScript, tutta in `index.html`. Pubblicabile su GitHub Pages così com’è
-(`netlify.toml` per Netlify). Dominio previsto: soluzioninformatiche.it.
+Pubblicazione: GitHub Pages (o Netlify con `netlify.toml`). Dominio: informaticazero.net.

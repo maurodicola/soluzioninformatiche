@@ -3,34 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soluzioni Informatiche · Eugenio Ferretti</title>
-<meta name="claude:search" content="Sito di una pagina per Soluzioni Informatiche di Eugenio Ferretti: assistenza informatica per privati, professionisti e piccole aziende. Servizi, a chi si rivolge, come funziona l'intervento, domande frequenti e contatti. Fascia azzurra con illustrazione di una scrivania con computer, rete e scudo di sicurezza, accenti arancioni.">
-<meta name="description" content="Soluzioni Informatiche di Eugenio Ferretti: assistenza su computer, reti, sicurezza e backup per privati, professionisti e piccole aziende. Interventi a domicilio e da remoto.">
-<link rel="canonical" href="https://soluzioninformatiche.it/">
+<title>Informatica Zero · Assistenza informatica</title>
+<meta name="claude:search" content="Sito di una pagina per Informatica Zero (informaticazero.net): assistenza informatica per privati, professionisti e piccole aziende. Servizi, a chi si rivolge, come funziona l'intervento, domande frequenti e contatti. Logo con la O blu, illustrazione di una scrivania con computer, rete e scudo di sicurezza, toni blu.">
+<meta name="description" content="Informatica Zero: assistenza su computer, reti, sicurezza e backup per privati, professionisti e piccole aziende. Interventi a domicilio e da remoto.">
+<link rel="canonical" href="https://informaticazero.net/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
-<meta property="og:site_name" content="Soluzioni Informatiche">
-<meta property="og:url" content="https://soluzioninformatiche.it/">
-<meta property="og:title" content="Soluzioni Informatiche · Eugenio Ferretti">
+<meta property="og:site_name" content="Informatica Zero">
+<meta property="og:url" content="https://informaticazero.net/">
+<meta property="og:title" content="Informatica Zero · La tecnologia, dal punto di partenza.">
 <meta property="og:description" content="Assistenza informatica per privati, professionisti e piccole aziende. A domicilio e da remoto.">
-<meta name="theme-color" content="#10223a">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310223a'/%3E%3Cpath d='M18 40V22h28v18' fill='none' stroke='%234fb3e8' stroke-width='4'/%3E%3Cpath d='M12 44h40' stroke='%23ff7a1a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://informaticazero.net/anteprima-informaticazero.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Informatica Zero .net – La tecnologia, dal punto di partenza.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   color-scheme:light dark;
-  --sky:#4fb3e8;
-  --navy:#10223a;
-  --orange:#ff7a1a;
-  --bg:light-dark(#ffffff,#0b1726);
-  --soft:light-dark(#eef6fb,#11233a);
-  --ink:light-dark(#10223a,#e8f1f8);
-  --muted:light-dark(#4a5d72,#a9bccd);
-  --line:light-dark(#d6e4ee,#22384f);
-  --card:light-dark(#ffffff,#132a44);
-  --head:"Outfit",system-ui,sans-serif;
+  --sky:#e8f3fd;
+  --blue:#0a7ad9;
+  --deep:#0b3c86;
+  --navy:#14202e;
+  --bg:light-dark(#ffffff,#0c1520);
+  --soft:light-dark(#f2f7fc,#111d2b);
+  --ink:light-dark(#1d2229,#e8eef5);
+  --muted:light-dark(#4f5b68,#a9b7c6);
+  --line:light-dark(#dbe5ef,#24364a);
+  --card:light-dark(#ffffff,#15253a);
+  --head:"Montserrat",system-ui,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 :root[data-theme=light]{color-scheme:light}
@@ -46,38 +53,38 @@ p{margin:0 0 1rem}
 .wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
 .skip{position:absolute;left:1rem;top:-5rem;z-index:50;padding:.7rem 1rem;background:#fff;color:#000}
 .skip:focus{top:1rem}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .todo{color:var(--muted);font-style:italic}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff}
+header{position:sticky;top:0;z-index:20;background:#fff;color:#1d2229;box-shadow:0 1px 0 #dbe5ef}
 .bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:1rem}
-.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
-.brand b{font-family:var(--head);font-weight:600;font-size:1.25rem;display:block;line-height:1.1}
-.brand small{display:block;font-size:.8rem;color:#b9d3e6}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{display:block;height:54px;width:auto}
 nav{display:flex;gap:1.6rem;align-items:center}
 nav a{text-decoration:none;font-size:.95rem;padding:.4rem 0}
-nav a:hover{color:var(--sky)}
-nav .cta{padding:.6rem 1.1rem;border-radius:10px;background:var(--orange);color:#10223a;font-weight:600}
-nav .cta:hover{background:#ff9447;color:#10223a}
-.menu{display:none;width:46px;height:46px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:none;color:inherit;font-size:1.2rem;cursor:pointer}
+nav a:hover{color:var(--blue)}
+nav .cta{padding:.6rem 1.1rem;border-radius:10px;background:var(--blue);color:#fff;font-weight:600}
+nav .cta:hover{background:var(--deep);color:#fff}
+.menu{display:none;width:46px;height:46px;border-radius:10px;border:1px solid #dbe5ef;background:none;color:inherit;font-size:1.2rem;cursor:pointer}
 
 /* hero */
-.hero{background:var(--sky);color:var(--navy);overflow:hidden}
+.hero{background:linear-gradient(160deg,#eef6fe 0%,#d9ebfb 100%);color:#1d2229;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2.5rem;align-items:center;padding-block:4rem}
-.hero h1{font-size:clamp(2.5rem,5.4vw,4.2rem)}
+.hero h1{font-size:clamp(2.4rem,5vw,3.9rem);font-weight:700}
+.hero h1 em{font-style:normal;color:var(--blue)}
 .lead{font-size:1.2rem;max-width:34rem;margin:1.4rem 0 2rem}
 .btns{display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:50px;padding:.8rem 1.5rem;border-radius:12px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.link{font-weight:600;text-underline-offset:.3em;text-decoration-thickness:2px;text-decoration-color:var(--orange)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;min-height:50px;padding:.8rem 1.5rem;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px);background:var(--deep)}
+.link{font-weight:600;text-underline-offset:.3em;text-decoration-thickness:2px;text-decoration-color:var(--blue)}
 .pills{display:flex;flex-wrap:wrap;gap:.5rem;margin:2rem 0 0;padding:0;list-style:none}
-.pills li{background:rgba(255,255,255,.55);padding:.35rem .8rem;border-radius:99px;font-size:.9rem;font-weight:500}
+.pills li{background:rgba(255,255,255,.75);color:var(--deep);padding:.35rem .8rem;border-radius:99px;font-size:.9rem;font-weight:500}
 .art svg{display:block;width:100%;height:auto}
 
 /* sections */
 section{padding-block:clamp(4rem,8vw,6.5rem)}
-.kicker{color:var(--orange);font-weight:600;margin-bottom:.7rem}
+.kicker{color:var(--blue);font-weight:600;margin-bottom:.7rem;text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem 3rem;margin-bottom:2.5rem}
 .head p{max-width:32rem;margin:0;color:var(--muted)}
 
@@ -89,49 +96,49 @@ section{padding-block:clamp(4rem,8vw,6.5rem)}
 
 .who{background:var(--soft)}
 .who .grid{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.who article{border-top:4px solid var(--sky);padding-top:1.2rem}
+.who article{border-top:4px solid var(--blue);padding-top:1.2rem}
 .who h3{font-size:1.6rem;margin-bottom:.6rem}
 .who p{color:var(--muted)}
 
-.steps{background:var(--navy);color:#fff}
-.steps .kicker{color:var(--sky)}
+.steps{background:linear-gradient(160deg,#0b3c86,#082a5e);color:#fff}
+.steps .kicker{color:#8cc8ff}
 .track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.5rem;margin:3rem 0 0;padding:0;list-style:none;counter-reset:s}
 .track li{position:relative;padding-top:4rem}
-.track li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;background:var(--orange);color:var(--navy);font-family:var(--head);font-weight:600;font-size:1.2rem}
-.track li::after{content:"";position:absolute;top:1.4rem;left:3.4rem;right:-1rem;height:2px;background:rgba(79,179,232,.4)}
+.track li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;background:#fff;color:var(--deep);font-family:var(--head);font-weight:600;font-size:1.2rem}
+.track li::after{content:"";position:absolute;top:1.4rem;left:3.4rem;right:-1rem;height:2px;background:rgba(140,200,255,.4)}
 .track li:last-child::after{display:none}
 .track h3{margin-bottom:.4rem}
-.track p{color:#b9d3e6;margin:0}
+.track p{color:#cfe3f8;margin:0}
 
 .two{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,5rem);align-items:start}
 details{border-bottom:1px solid var(--line);padding:1rem 0}
 details:first-of-type{border-top:1px solid var(--line)}
 summary{cursor:pointer;font-family:var(--head);font-weight:500;font-size:1.2rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:44px;align-items:center}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--orange);font-size:1.6rem;line-height:1;transition:transform .2s}
+summary::after{content:"+";color:var(--blue);font-size:1.6rem;line-height:1;transition:transform .2s}
 details[open] summary::after{transform:rotate(45deg)}
 details p{margin:.7rem 0 0;color:var(--muted);max-width:44rem}
 
-.contact{background:var(--sky);color:var(--navy)}
+.contact{background:linear-gradient(160deg,#eef6fe 0%,#d9ebfb 100%);color:#1d2229}
 .contact .lead{margin-bottom:0}
-.panel{background:#fff;color:#10223a;border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem)}
-.panel h3{font-size:1.5rem}
+.panel{background:#fff;color:#1d2229;box-shadow:0 10px 30px rgba(11,60,134,.08);border-radius:20px;padding:clamp(1.5rem,4vw,2.4rem)}
+.panel img{display:block;width:min(260px,100%);height:auto;margin-bottom:.4rem}
 dl{display:grid;gap:1rem;margin:1.4rem 0 0}
-dt{font-size:.85rem;color:#4a5d72;font-weight:600}
+dt{font-size:.85rem;color:#4f5b68;font-weight:600}
 dd{margin:0}
-.panel .todo{color:#4a5d72}
+.panel .todo{color:#4f5b68}
 
-footer{background:var(--navy);color:#b9d3e6;padding-block:2.2rem;font-size:.9rem}
+footer{background:var(--navy);color:#b7c4d2;padding-block:2.2rem;font-size:.9rem}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
 footer b{font-family:var(--head);color:#fff;font-weight:600}
 footer p{margin:0}
 
 @media (max-width:900px){
   .menu{display:grid;place-items:center}
-  nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.25rem;background:var(--navy)}
+  nav{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:.5rem 1.25rem 1.25rem;background:#fff;box-shadow:0 12px 20px rgba(0,0,0,.08)}
   nav.open{display:flex}
-  nav a{padding:.9rem 0;border-bottom:1px solid rgba(255,255,255,.12)}
-  nav .cta{margin-top:1rem;text-align:center;border:0}
+  nav a{padding:.9rem 0;border-bottom:1px solid #e6edf4}
+  nav .cta{margin-top:1rem;text-align:center;border:0;color:#fff}
   .hero .wrap,.two{grid-template-columns:1fr}
   .hero .wrap{padding-top:3rem}
   .track{grid-template-columns:1fr 1fr}
@@ -146,9 +153,8 @@ footer p{margin:0}
 
 <header>
   <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Soluzioni Informatiche, torna all’inizio">
-      <svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1c3656"/><path d="M18 40V22h28v18" fill="none" stroke="#4fb3e8" stroke-width="4"/><path d="M12 44h40" stroke="#ff7a1a" stroke-width="4" stroke-linecap="round"/></svg>
-      <span><b>Soluzioni Informatiche</b><small>Eugenio Ferretti</small></span>
+    <a class="brand" href="#top" aria-label="Informatica Zero, torna all’inizio">
+      <img src="logo-header.png" width="420" height="181" alt="Informatica Zero .net">
     </a>
     <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Apri il menu">☰</button>
     <nav id="nav" aria-label="Navigazione principale">
@@ -165,8 +171,8 @@ footer p{margin:0}
   <section class="hero" id="top">
     <div class="wrap">
       <div>
-        <h1>Il computer non va? Ci pensa Eugenio.</h1>
-        <p class="lead">Assistenza informatica per privati, professionisti e piccole aziende: riparazioni, reti, sicurezza e backup, spiegati in parole semplici.</p>
+        <h1>Il computer non va? <em>Ripartiamo da zero.</em></h1>
+        <p class="lead">Assistenza informatica per privati, professionisti e piccole aziende: riparazioni, reti, sicurezza e backup, spiegati in parole semplici. La tecnologia, dal punto di partenza.</p>
         <div class="btns">
           <a class="btn" href="#contatti">Richiedi assistenza <span aria-hidden="true">→</span></a>
           <a class="link" href="#servizi">Vedi i servizi</a>
@@ -181,33 +187,33 @@ footer p{margin:0}
         <svg viewBox="0 0 600 440">
           <!-- nuvola e collegamenti -->
           <path d="M455 70a38 38 0 0 1 73 8 30 30 0 0 1-4 60H440a32 32 0 0 1 15-68z" fill="#fff"/>
-          <path d="M480 140v60M480 200H360" stroke="#10223a" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
+          <path d="M480 140v60M480 200H360" stroke="#0b3c86" stroke-width="3" stroke-dasharray="6 6" fill="none"/>
           <!-- router -->
-          <rect x="70" y="150" width="120" height="44" rx="10" fill="#10223a"/>
-          <circle cx="95" cy="172" r="5" fill="#ff7a1a"/><circle cx="113" cy="172" r="5" fill="#4fb3e8"/><circle cx="131" cy="172" r="5" fill="#4fb3e8"/>
-          <path d="M95 150v-34M165 150v-34" stroke="#10223a" stroke-width="5" stroke-linecap="round"/>
+          <rect x="70" y="150" width="120" height="44" rx="10" fill="#0b3c86"/>
+          <circle cx="95" cy="172" r="5" fill="#0a7ad9"/><circle cx="113" cy="172" r="5" fill="#5fb0f5"/><circle cx="131" cy="172" r="5" fill="#5fb0f5"/>
+          <path d="M95 150v-34M165 150v-34" stroke="#0b3c86" stroke-width="5" stroke-linecap="round"/>
           <path d="M130 108a26 26 0 0 1 36 0M120 96a42 42 0 0 1 56 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/>
-          <path d="M190 172h70" stroke="#10223a" stroke-width="3" stroke-dasharray="6 6"/>
+          <path d="M190 172h70" stroke="#0b3c86" stroke-width="3" stroke-dasharray="6 6"/>
           <!-- scrivania -->
-          <rect x="30" y="380" width="540" height="16" rx="6" fill="#10223a"/>
-          <rect x="60" y="396" width="14" height="44" fill="#10223a"/><rect x="526" y="396" width="14" height="44" fill="#10223a"/>
+          <rect x="30" y="380" width="540" height="16" rx="6" fill="#0b3c86"/>
+          <rect x="60" y="396" width="14" height="44" fill="#0b3c86"/><rect x="526" y="396" width="14" height="44" fill="#0b3c86"/>
           <!-- monitor -->
-          <rect x="230" y="150" width="270" height="180" rx="14" fill="#10223a"/>
-          <rect x="246" y="166" width="238" height="140" rx="6" fill="#eaf6fd"/>
-          <rect x="262" y="184" width="120" height="12" rx="6" fill="#10223a"/>
-          <rect x="262" y="206" width="180" height="8" rx="4" fill="#9fd3f0"/>
-          <rect x="262" y="222" width="150" height="8" rx="4" fill="#9fd3f0"/>
-          <rect x="262" y="248" width="86" height="34" rx="8" fill="#ff7a1a"/>
-          <path d="M440 245l12 12 22-24" stroke="#10223a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="350" y="330" width="30" height="34" fill="#10223a"/>
-          <rect x="310" y="362" width="110" height="18" rx="6" fill="#10223a"/>
+          <rect x="230" y="150" width="270" height="180" rx="14" fill="#0b3c86"/>
+          <rect x="246" y="166" width="238" height="140" rx="6" fill="#ffffff"/>
+          <rect x="262" y="184" width="120" height="12" rx="6" fill="#0b3c86"/>
+          <rect x="262" y="206" width="180" height="8" rx="4" fill="#a8d2f7"/>
+          <rect x="262" y="222" width="150" height="8" rx="4" fill="#a8d2f7"/>
+          <rect x="262" y="248" width="86" height="34" rx="8" fill="#0a7ad9"/>
+          <path d="M440 245l12 12 22-24" stroke="#0b3c86" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="350" y="330" width="30" height="34" fill="#0b3c86"/>
+          <rect x="310" y="362" width="110" height="18" rx="6" fill="#0b3c86"/>
           <!-- portatile -->
-          <rect x="86" y="276" width="124" height="80" rx="8" fill="#1c3656"/>
-          <rect x="96" y="286" width="104" height="60" rx="4" fill="#4fb3e8" opacity=".55"/>
-          <path d="M70 356h156l-10 24H80z" fill="#10223a"/>
+          <rect x="86" y="276" width="124" height="80" rx="8" fill="#14509f"/>
+          <rect x="96" y="286" width="104" height="60" rx="4" fill="#5fb0f5" opacity=".55"/>
+          <path d="M70 356h156l-10 24H80z" fill="#0b3c86"/>
           <!-- scudo -->
-          <path d="M530 250l40 14v30c0 28-18 46-40 56-22-10-40-28-40-56v-30z" fill="#ff7a1a"/>
-          <path d="M514 298l12 12 20-22" stroke="#10223a" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M530 250l40 14v30c0 28-18 46-40 56-22-10-40-28-40-56v-30z" fill="#0a7ad9"/>
+          <path d="M514 298l12 12 20-22" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
           <!-- tazza -->
           <rect x="452" y="344" width="30" height="36" rx="6" fill="#fff"/>
           <path d="M482 352h8a8 8 0 0 1 0 16h-8" stroke="#fff" stroke-width="5" fill="none"/>
@@ -266,13 +272,12 @@ footer p{margin:0}
   <section class="contact" id="contatti">
     <div class="wrap two">
       <div>
-        <p class="kicker" style="color:#10223a">Contatti</p>
+        <p class="kicker" style="color:var(--deep)">Contatti</p>
         <h2>Raccontami il problema, troviamo la soluzione.</h2>
         <p class="lead">Rispondo personalmente. Se puoi, descrivi cosa succede e da quando: mi aiuta a capire subito come intervenire.</p>
       </div>
       <aside class="panel">
-        <h3>Soluzioni Informatiche</h3>
-        <p style="margin:0;color:#4a5d72">Eugenio Ferretti</p>
+        <img src="logo-informaticazero.png" width="900" height="461" alt="Informatica Zero .net – La tecnologia, dal punto di partenza.">
         <dl>
           <div><dt>Telefono e WhatsApp</dt><dd class="todo">Numero da inserire</dd></div>
           <div><dt>Email</dt><dd class="todo">Indirizzo email da inserire</dd></div>
@@ -286,8 +291,8 @@ footer p{margin:0}
 
 <footer>
   <div class="wrap">
-    <p><b>Soluzioni Informatiche</b> · Eugenio Ferretti</p>
-    <p>© <span id="year">2026</span> · P. IVA <span class="todo" style="color:inherit">da inserire</span> · soluzioninformatiche.it</p>
+    <p><b>Informatica Zero</b> · La tecnologia, dal punto di partenza.</p>
+    <p>© <span id="year">2026</span> · P. IVA <span class="todo" style="color:inherit">da inserire</span> · informaticazero.net</p>
   </div>
 </footer>
 
@@ -309,7 +314,7 @@ footer p{margin:0}
     ['remote','Assistenza da remoto','Molti problemi si risolvono senza spostarsi: mi collego al tuo computer, con il tuo consenso, e intervengo subito.'],
     ['web','Email, cloud e consulenza','Configurazione di posta e servizi cloud, consigli per l’acquisto di nuovi dispositivi e trasferimento dei dati dal vecchio al nuovo.']
   ];
-  document.getElementById('services').innerHTML=services.map(([i,t,d])=>`<article class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+  document.getElementById('services').innerHTML=services.map(([i,t,d])=>`<article class="svc"><svg viewBox="0 0 48 48" fill="none" stroke="#0a7ad9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[i]}</svg><h3>${t}</h3><p>${d}</p></article>`).join('');
 
   const btn=document.querySelector('.menu'),nav=document.getElementById('nav');
   const setMenu=o=>{nav.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o));btn.textContent=o?'×':'☰';};
